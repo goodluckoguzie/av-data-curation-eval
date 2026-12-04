@@ -1,7 +1,6 @@
-# Autonomous Driving Data Curation and Evaluation — Roadmap (20 Weeks)
+# Roadmap (20 Weeks)
 
-## Phase 1 — Weeks 1–12: Flagship
-**Data curation + evaluation pipeline**
+## Phase 1 — Weeks 1–12
 
 | Week | Focus | Done when |
 |------|-------|-----------|
@@ -18,15 +17,10 @@
 | 11 | Engineering hardening | CLI + configs + basic tests |
 | 12 | Final packaging | Polished README + demo + report |
 
-## Phase 2 — Weeks 13–16: Perception
-Error analysis + one targeted improvement (camera-only or 3D semseg).
+## Phase 2 — Weeks 13–16
 
-## Phase 3 — Weeks 17–20: System impact
+Perception error analysis + one targeted improvement.
+
+## Phase 3 — Weeks 17–20
+
 Prediction → planning / closed-loop proxy metrics.
-
-## Weekly cadence
-
-- Mon: plan experiment
-- Tue/Wed: implement + run
-- Thu: analyze + write findings
-- Fri: cleanup, document, push, weekly log

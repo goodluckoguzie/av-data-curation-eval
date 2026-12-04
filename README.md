@@ -1,11 +1,6 @@
 # Autonomous Driving Data Curation and Evaluation
 
-Research-engineering project aligned with Waymo-style **data selection**, **evaluation**, and **system impact** work.
-
-**Repo:** `av-data-curation-eval`
-
-**Question we answer:**  
-Can smart data selection beat random sampling at equal training budget for autonomous driving motion forecasting?
+Can smart data selection beat random sampling at equal training budget for motion forecasting?
 
 ## Status
 
@@ -13,38 +8,36 @@ Can smart data selection beat random sampling at equal training budget for auton
 - Phase 2 (Weeks 13–16): Perception mini-project — not started
 - Phase 3 (Weeks 17–20): Prediction → planning impact — not started
 
-See [ROADMAP.md](ROADMAP.md) for the full plan.
+See [ROADMAP.md](ROADMAP.md).
 
-## Repo layout
+## Layout
 
 ```text
-av-data-curation-eval/
-├── configs/          # experiment configs
-├── data/             # local data pointers / manifests (no raw Waymo dumps)
-├── experiments/      # run logs, metrics, artifacts
-├── notebooks/        # exploration notebooks
-├── reports/          # written findings
-├── scripts/          # CLI entrypoints
-├── src/              # library code
-└── tests/            # unit tests
+configs/
+data/
+experiments/
+notebooks/
+reports/
+scripts/
+src/
+tests/
 ```
 
-## Quick start (Week 1)
+## Quick start
 
 ```bash
-cd av-data-curation-eval
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/smoke_check.py
 ```
 
-## Dataset note
+## Dataset
 
-This project uses the [Waymo Open Dataset](https://waymo.com/open/) under its license terms.  
-Raw dataset files are **not** committed here. Keep local paths in `configs/` or env vars.
+Uses [Waymo Open Dataset](https://waymo.com/open/) under its license terms.  
+Raw data is not committed. Set local paths in `.env` or `configs/`.
 
 ## License
 
-Code in this repo: MIT (see `LICENSE`).  
-Waymo Open Dataset: separate terms — https://waymo.com/open/terms/
+Code: MIT (`LICENSE`).  
+Dataset: https://waymo.com/open/terms/
