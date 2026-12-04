@@ -2,12 +2,6 @@
 
 Can smart data selection beat random sampling at equal training budget for motion forecasting?
 
-## Status
-
-- Phase 1 (Weeks 1–12): Data curation + evaluation pipeline — **in progress**
-- Phase 2 (Weeks 13–16): Perception mini-project — not started
-- Phase 3 (Weeks 17–20): Prediction → planning impact — not started
-
 See [ROADMAP.md](ROADMAP.md).
 
 ## Layout
