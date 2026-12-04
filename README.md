@@ -20,8 +20,7 @@ tests/
 ## Quick start
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
+conda activate waymo
 pip install -r requirements.txt
 python scripts/smoke_check.py
 ```
