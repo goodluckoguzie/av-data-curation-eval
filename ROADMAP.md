@@ -1,7 +1,7 @@
-# Full Roadmap (20 Weeks)
+# Autonomous Driving Data Curation and Evaluation — Roadmap (20 Weeks)
 
 ## Phase 1 — Weeks 1–12: Flagship
-**Autonomous Driving Data Selection + Evaluation Pipeline**
+**Data curation + evaluation pipeline**
 
 | Week | Focus | Done when |
 |------|-------|-----------|

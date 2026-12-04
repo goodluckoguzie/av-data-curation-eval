@@ -1,6 +1,8 @@
-# AV Data Curation + Evaluation
+# Autonomous Driving Data Curation and Evaluation
 
 Research-engineering project aligned with Waymo-style **data selection**, **evaluation**, and **system impact** work.
+
+**Repo:** `av-data-curation-eval`
 
 **Question we answer:**  
 Can smart data selection beat random sampling at equal training budget for autonomous driving motion forecasting?

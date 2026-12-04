@@ -1,4 +1,5 @@
-project: av-data-curation-eval
+project: autonomous-driving-data-curation-and-evaluation
+project_slug: av-data-curation-eval
 phase: 1
 week: 1
 seed: 42
