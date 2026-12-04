@@ -1,0 +1,19 @@
+project: av-data-curation-eval
+phase: 1
+week: 1
+seed: 42
+
+task: motion_forecasting
+data:
+  root: ${WAYMO_MOTION_DATA_DIR}
+  subset_size: 100
+
+train:
+  batch_size: 32
+  max_epochs: 1
+  lr: 0.001
+
+eval:
+  metrics:
+    - minADE
+    - minFDE

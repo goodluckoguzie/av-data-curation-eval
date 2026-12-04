@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Experiment / data artifacts (keep structure, ignore heavy files)
+data/raw/
+data/processed/
+experiments/**/*.pt
+experiments/**/*.ckpt
+experiments/**/*.h5
+experiments/**/*.parquet
+experiments/**/*.tfrecord
+experiments/**/*.bin
+notebooks/.ipynb_checkpoints/
+
+# Waymo / large local dumps
+*.tfrecord
+*.tfrecords
+*.pcd
+*.bag
+
+# Logs
+*.log
+wandb/
+mlruns/
