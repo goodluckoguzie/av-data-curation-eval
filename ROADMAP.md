@@ -1,6 +1,6 @@
 # Roadmap (20 Weeks)
 
-## Phase 1 — Weeks 1–12
+## Phase 1: Weeks 1-12
 
 | Week | Focus | Done when |
 |------|-------|-----------|
@@ -13,14 +13,14 @@
 | 7 | Advanced selection (influence/proxy) | Advanced method benchmark |
 | 8 | Scaling study (10/25/50/100%) | Scaling plots + conclusions |
 | 9 | Slice-based evaluation | Slice metrics table |
-| 10 | Failure analysis toolkit | 10–15 case writeups |
+| 10 | Failure analysis toolkit | 10-15 case writeups |
 | 11 | Engineering hardening | CLI + configs + basic tests |
 | 12 | Final packaging | Polished README + demo + report |
 
-## Phase 2 — Weeks 13–16
+## Phase 2: Weeks 13-16
 
 Perception error analysis + one targeted improvement.
 
-## Phase 3 — Weeks 17–20
+## Phase 3: Weeks 17-20
 
 Prediction → planning / closed-loop proxy metrics.
